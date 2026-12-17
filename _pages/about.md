@@ -42,6 +42,7 @@ Here are the links to some of my professional websites: <b><a a href="CV.pdf" ta
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two papers got accepted by ICLR 2027 (<font color=red><b>CCF-A</b></font>)!
 - *2026.12*: &nbsp;🎉🎉 Two papers got accepted by AAAI 2027 (<font color=red><b>CCF-A</b></font>)!
 - *2026.11*: &nbsp;🎉🎉 Our paper got accepted by VLDB Journal (<font color=red><b>CCF-A</b></font>)!
 - *2026.11*: &nbsp;🎉🎉 Our paper got accepted by WSDM 2027 (<font color=red><b>CCF-B</b></font>)!
@@ -101,7 +102,11 @@ Here are the links to some of my professional websites: <b><a a href="CV.pdf" ta
 
 ## Conference
 
-***Statistics: SIGMOD - 2, ICDE - 2, KDD - 1, NeurIPS - 1, AAAI - 3, IJCAI - 3, CVPR - 1, DAC - 1, RTSS - 1, CIKM - 2, ICDM - 1, WSDM - 1, CODES - 1, ICS - 1, ICASSP - 2, COGSCI - 1, KSEM - 1, ICPADS - 1, SEKE - 1***
+***Statistics: SIGMOD - 2, ICDE - 2, KDD - 1, ICLR - 2, NeurIPS - 1, AAAI - 3, IJCAI - 3, CVPR - 1, DAC - 1, RTSS - 1, CIKM - 2, ICDM - 1, WSDM - 1, CODES - 1, ICS - 1, ICASSP - 2, COGSCI - 1, KSEM - 1, ICPADS - 1, SEKE - 1***
+
+**[C29]** Yingbo Zhou, **Yutong Ye**, Shuhao Li, Rui Qian, Jintao Chen, Qiang Huang, Jian Xiong, Lemao Liu, Mingsong Chen, and Dejing Dou. [ClockUp: Clock-Structured Additive Uncertainty Modeling for Non-stationary Probabilistic Time Series Forecasting](). International Conference on Learning Representations (**ICLR, CCF-A**), California, USA, April 26-30, 2027.
+
+**[C28]** Jianzhe Li, Yutong Ye, Yingbo Zhou, Nan Zhang, Xiang Lian, and Mingsong Chen. [DSCA-KT: Dual-State Context-Aware Model for Dynamic Knowledge Tracing](). International Conference on Learning Representations (**ICLR, CCF-A**), California, USA, April 26-30, 2027.
 
 **[C27]** Beibei Xu, Yutong Ye, Hanqi Sun, Yuejun Jiao, Zhou Qiong, and Mingsong Chen. [TaskBound: Reconstructing Capability-Aligned Subtask Boundaries](). AAAI Conference on Artificial Intelligence (**AAAI, CCF-A**), Montréal, Canada, February 16-23, 2027.
 
